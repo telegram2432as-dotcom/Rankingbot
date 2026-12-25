@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: yamraj-userbot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: STRING_SESSION
+        sync: false
+      - key: MUSIC_API
+        value: https://music-api-2-production-1d61.up.railway.app
+      - key: PORT
+        value: "10000"
