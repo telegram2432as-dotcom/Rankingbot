@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: yamraj-userbot
+    name: chat_v
     runtime: docker
     dockerfilePath: ./Dockerfile
     envVars:
